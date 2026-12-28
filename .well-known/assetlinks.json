@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.gusttavogomes49_boop.twa",
+    "sha256_cert_fingerprints": ["C6:89:AB:DC:24:DB:F7:E4:09:EE:9C:DC:69:E9:D4:6A:5C:91:6D:1F:20:16:93:09:29:BD:A9:6F:DE:E3:C4:8F"]
+  }
+}]
